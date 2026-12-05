@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "EasyConnect manager",
+    "description": "Adds a compact VPN control above the account area at the sidebar foot to connect or disconnect the local Sangfor EasyConnect VPN with one click. Status is detected from the virtual adapter; save the server and enable remember-password in the client first."
+  }
+}

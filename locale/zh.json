@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "EasyConnect 管理器",
+    "description": "在左下角账户上方提供 VPN 小操作栏，点一下即可连接或断开本机深信服 EasyConnect。状态由虚拟网卡自动判断；需先在客户端保存服务器并勾选记住密码。"
+  }
+}

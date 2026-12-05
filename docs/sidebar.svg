@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-labelledby="title desc">
+  <title id="title">EasyConnect 管理器在侧栏中的位置</title>
+  <desc id="desc">示意图：宽侧栏底部显示「VPN 已连接」状态点与文字，窄侧栏只显示状态点，二者都位于账户/设置区上方。</desc>
+
+  <defs>
+    <linearGradient id="onDot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="dotGlow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="panelShadow" x="-20%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="440" fill="#f7f8fa"/>
+
+  <!-- ============ 宽侧栏 ============ -->
+  <text x="52" y="34" font-family="'Segoe UI','Microsoft YaHei',system-ui,sans-serif" font-size="13" font-weight="600" fill="#64748b">宽侧栏</text>
+
+  <g filter="url(#panelShadow)">
+    <rect x="52" y="48" width="236" height="300" rx="12" fill="#ffffff" stroke="#e6e8ec"/>
+  </g>
+
+  <!-- 侧栏内容占位 -->
+  <g fill="#eceef2">
+    <rect x="76" y="76" width="150" height="11" rx="5.5"/>
+    <rect x="76" y="102" width="188" height="11" rx="5.5"/>
+    <rect x="76" y="128" width="122" height="11" rx="5.5"/>
+    <rect x="76" y="154" width="166" height="11" rx="5.5"/>
+  </g>
+
+  <!-- VPN 按钮：已连接（高亮态） -->
+  <rect x="64" y="196" width="212" height="38" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <circle cx="86" cy="215" r="4.5" fill="url(#onDot)" filter="url(#dotGlow)"/>
+  <text x="102" y="219.5" font-family="'Segoe UI','Microsoft YaHei',system-ui,sans-serif" font-size="13" font-weight="600" fill="#047857">VPN 已连接</text>
+
+  <!-- 未连接态（对比） -->
+  <rect x="64" y="244" width="212" height="38" rx="8" fill="none" stroke="#e6e8ec" stroke-dasharray="4 4"/>
+  <circle cx="86" cy="263" r="4.5" fill="#c3c8d1"/>
+  <text x="102" y="267.5" font-family="'Segoe UI','Microsoft YaHei',system-ui,sans-serif" font-size="13" font-weight="550" fill="#8b93a1">一键连接 VPN</text>
+
+  <!-- 分隔线 -->
+  <line x1="64" y1="304" x2="276" y2="304" stroke="#eceef2"/>
+
+  <!-- 账户 / 设置 -->
+  <circle cx="88" cy="326" r="11" fill="#e8eaef"/>
+  <path d="M88 321.5a3.6 3.6 0 100 7.2 3.6 3.6 0 000-7.2zm0 9c-3.1 0-6 1.6-6 3.6v.9h12v-.9c0-2-2.9-3.6-6-3.6z" fill="#9aa2b1"/>
+  <text x="112" y="330.5" font-family="'Segoe UI','Microsoft YaHei',system-ui,sans-serif" font-size="12.5" fill="#7c8494">账户 / 设置</text>
+
+  <!-- 标注：在账户区上方 -->
+  <path d="M300 215 L292 215" stroke="#94a3b8" stroke-width="1.2" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 L7 3.5 L0 7 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <text x="306" y="212" font-family="'Segoe UI','Microsoft YaHei',system-ui,sans-serif" font-size="11.5" fill="#64748b">绿点＝已连接，点击即断开</text>
+  <text x="306" y="232" font-family="'Segoe UI','Microsoft YaHei',system-ui,sans-serif" font-size="11.5" fill="#94a3b8">灰点＝未连接，点击即连接</text>
+  <text x="306" y="330" font-family="'Segoe UI','Microsoft YaHei',system-ui,sans-serif" font-size="11.5" fill="#64748b">↑ 按钮固定在账户区上方</text>
+
+  <!-- ============ 窄侧栏 ============ -->
+  <text x="524" y="34" font-family="'Segoe UI','Microsoft YaHei',system-ui,sans-serif" font-size="13" font-weight="600" fill="#64748b">窄侧栏</text>
+
+  <g filter="url(#panelShadow)">
+    <rect x="524" y="48" width="72" height="300" rx="12" fill="#ffffff" stroke="#e6e8ec"/>
+  </g>
+
+  <!-- 折叠状态的点 -->
+  <circle cx="560" cy="215" r="5.5" fill="url(#onDot)" filter="url(#dotGlow)"/>
+  <line x1="540" y1="304" x2="580" y2="304" stroke="#eceef2"/>
+  <circle cx="560" cy="326" r="11" fill="#e8eaef"/>
+  <path d="M560 321.5a3.6 3.6 0 100 7.2 3.6 3.6 0 000-7.2zm0 9c-3.1 0-6 1.6-6 3.6v.9h12v-.9c0-2-2.9-3.6-6-3.6z" fill="#9aa2b1"/>
+
+  <text x="524" y="378" font-family="'Segoe UI','Microsoft YaHei',system-ui,sans-serif" font-size="11.5" fill="#94a3b8">只保留状态点，不占额外空间</text>
+
+  <!-- 底部说明 -->
+  <text x="52" y="410" font-family="'Segoe UI','Microsoft YaHei',system-ui,sans-serif" font-size="11" fill="#a8b0bd">示意图 · 实际样式跟随 DSH 主题变量，明暗主题自动适配</text>
+</svg>

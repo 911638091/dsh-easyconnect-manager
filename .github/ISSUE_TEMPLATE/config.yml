@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用问题与讨论
+    url: https://github.com/911638091/dsh-easyconnect-manager/discussions
+    about: 安装、配置、使用上的疑问请到 Discussions，不要开 Issue。

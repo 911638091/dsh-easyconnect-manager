@@ -1,0 +1,4 @@
+- insert:
+    - id: easyconnect-manager
+      name: 'dsh-easyconnect-manager'
+      config: {}

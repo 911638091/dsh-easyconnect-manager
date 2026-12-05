@@ -1,0 +1,58 @@
+{
+  "name": "dsh-easyconnect-manager",
+  "version": "1.0.0",
+  "description": "在 DeepSeek Harness 侧栏一键连接/断开本机深信服 EasyConnect VPN 的插件（仅 Windows）",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "scripts/easyconnect.ps1",
+    "locale/*.json",
+    "icon.svg",
+    "docs/sidebar.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "easyconnect",
+    "sangfor",
+    "vpn"
+  ],
+  "author": "miao",
+  "license": "MIT",
+  "homepage": "https://github.com/911638091/dsh-easyconnect-manager#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/911638091/dsh-easyconnect-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/911638091/dsh-easyconnect-manager/issues"
+  },
+  "os": [
+    "win32"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
