@@ -20,7 +20,9 @@
     "docs/sidebar.svg",
     "README.md",
     "README.en.md",
-    "LICENSE"
+    "LICENSE",
+    "screenshots.json",
+    "assets/*.png"
   ],
   "keywords": [
     "dsh",
@@ -48,7 +50,9 @@
     "dsh": ">=0.2.0"
   },
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
     "client": {
       "platform": "web",
       "immediately": true,

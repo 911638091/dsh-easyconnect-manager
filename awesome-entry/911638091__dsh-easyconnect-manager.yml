@@ -1,0 +1,8 @@
+url: https://github.com/911638091/dsh-easyconnect-manager
+name: 911638091/dsh-easyconnect-manager
+category: tools
+description:
+  en: 'Connects and disconnects the local Sangfor EasyConnect VPN from a row above the sidebar account area, polling status every 10 seconds.'
+
+  zh: '在侧栏账户区上方加一行，一键连接或断开本机深信服 EasyConnect VPN，每 10 秒刷新一次状态。'
+icon: https://raw.githubusercontent.com/911638091/dsh-easyconnect-manager/main/assets/icon-180.png
