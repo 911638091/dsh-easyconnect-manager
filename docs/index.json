@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "miao's DSH plugins",
+    "zh": "miao 的 DSH 插件"
+  },
+  "description": {
+    "en": "Small, dependency-free plugins for DeepSeek Harness.",
+    "zh": "面向 DeepSeek Harness 的小而零依赖的插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-easyconnect-manager",
+      "title": {
+        "en": "EasyConnect manager",
+        "zh": "EasyConnect 管理器"
+      },
+      "description": {
+        "en": "Connect or disconnect the local Sangfor EasyConnect VPN from the sidebar footer in one click.",
+        "zh": "在侧栏底部一键连接或断开本机深信服 EasyConnect VPN。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImVjU2hpZWxkIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjM2I4MmY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMWU1YmJmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZD0iTTE4IDRsMTEgNC42djguMmMwIDctNC42IDEzLjItMTEgMTUuMi02LjQtMi0xMS04LjItMTEtMTUuMlY4LjZMMTggNHoiIGZpbGw9InVybCgjZWNTaGllbGQpIi8+PHBhdGggZD0iTTEyLjYgMTguMmwzLjYgMy42IDcuMi03LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
+      "author": "miao",
+      "homepage": "https://github.com/911638091/dsh-easyconnect-manager#readme",
+      "repository": {
+        "url": "https://github.com/911638091/dsh-easyconnect-manager"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796437466,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/911638091/dsh-easyconnect-manager",
+            "commit": "51715f927eef1e6ab3c9e311abdbd2864d7fadaa"
+          },
+          "engines": {
+            "dsh": ">=0.2.0"
+          }
+        }
+      ]
+    }
+  ]
+}
